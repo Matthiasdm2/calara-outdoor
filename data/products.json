@@ -1,0 +1,244 @@
+[
+  {
+    "id": "cala-dining-set",
+    "name": "Cala Dining Set",
+    "collection": "Cala Teak",
+    "collectionDescription": "Cala Teak radiates Mediterranean elegance with flowing curves and sculptural forms. This collection brings the warm atmosphere of handmade teak furniture outdoors with timeless, artisanal quality.",
+    "description": "Cala brings the warm elegance of Mediterranean design outdoors. This dining set with soft curves and solid teak radiates resort luxury.",
+    "image": "/images/cala-teak-collectie.png",
+    "images": [
+      "/images/cala-teak-collectie.png",
+      "/images/product-1.jpg",
+      "/images/hero.jpg",
+      "/images/teak-outdoor-living.png"
+    ]
+  },
+  {
+    "id": "cala-lounge-module",
+    "name": "Cala Lounge Module",
+    "collection": "Cala Teak",
+    "description": "Modular lounge set with sculptural forms and generous comfort. Perfect for villas and pool houses.",
+    "image": "/images/product-2.jpg",
+    "images": [
+      "/images/product-2.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "cala-sunbeds",
+    "name": "Cala Sunbeds",
+    "collection": "Cala Teak",
+    "description": "Luxury sunbeds with Mediterranean curves for ultimate relaxation. Perfect for pool houses and resorts.",
+    "image": "/images/product-3.jpg",
+    "images": [
+      "/images/product-3.jpg",
+      "/images/craft.jpg"
+    ]
+  },
+  {
+    "id": "coastline-dining",
+    "name": "Coastline Stripe Dining Set",
+    "collection": "Coastline Stripe",
+    "collectionDescription": "Coastline Stripe combines nautical tradition with modern architecture. The characteristic vertical slats create shaded patterns and a timeless look that perfectly fits outdoor spaces.",
+    "description": "Modern classic with clean lines and refined teak wood. Timeless, minimalist look with maximum luxury.",
+    "image": "/images/coastline-stripe-collectie.png",
+    "images": [
+      "/images/coastline-stripe-collectie.png",
+      "/images/product-1.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "coastline-lounge",
+    "name": "Coastline Stripe Lounge",
+    "collection": "Coastline Stripe",
+    "description": "Architectural lounge set with clean slat structure. Perfect for modern homes and minimalist terraces.",
+    "image": "/images/product-2.jpg",
+    "images": [
+      "/images/product-2.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "coastline-sunbed",
+    "name": "Coastline Stripe Sunbed",
+    "collection": "Coastline Stripe",
+    "description": "Modern sunbed with clean lines. Completes the Coastline collection for ultimate outdoor comfort.",
+    "image": "/images/product-3.jpg",
+    "images": [
+      "/images/product-3.jpg",
+      "/images/craft.jpg"
+    ]
+  },
+  {
+    "id": "nordic-dining",
+    "name": "Nordic Rope Dining Set",
+    "collection": "Nordic Rope",
+    "collectionDescription": "Nordic Rope unites Scandinavian simplicity with artisanal craftsmanship. The characteristic rope weaving combined with light teak creates a cozy, natural atmosphere.",
+    "description": "Fresh and timeless design with refined rope weaving and solid teak. Scandinavian light for elegant gardens.",
+    "image": "/images/nordic.png",
+    "images": [
+      "/images/nordic.png",
+      "/images/product-1.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "nordic-lounge",
+    "name": "Nordic Rope Lounge",
+    "collection": "Nordic Rope",
+    "description": "Luchtige loungeset met Scandinavisch design. Perfect comfort voor breed publiek en elegante buitenruimtes.",
+    "image": "/images/product-2.jpg",
+    "images": [
+      "/images/product-2.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "nordic-sunbeds",
+    "name": "Nordic Rope Sunbeds",
+    "collection": "Nordic Rope",
+    "description": "Scandinavian sunbeds with characteristic rope weaving. Fresh design for elegant outdoor spaces.",
+    "image": "/images/product-3.jpg",
+    "images": [
+      "/images/product-3.jpg",
+      "/images/craft.jpg"
+    ]
+  },
+  {
+    "id": "monaco-lounge",
+    "name": "Monaco Block Lounge",
+    "collection": "Monaco Block",
+    "collectionDescription": "Monaco Block represents powerful elegance with massive block legs and wide, stable surfaces. This collection radiates luxury and durability.",
+    "description": "Pure sculpture in teak with powerful block legs and wide surfaces. For premium clients and luxury hotels.",
+    "image": "/images/monaco-block.png",
+    "images": [
+      "/images/monaco-block.png",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "monaco-dining",
+    "name": "Monaco Block Dining Set",
+    "collection": "Monaco Block",
+    "description": "Statement dining set with heavy block forms. High luxury for designer patios.",
+    "image": "/images/product-2.jpg",
+    "images": [
+      "/images/product-2.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "monaco-sunbeds",
+    "name": "Monaco Block Sunbeds",
+    "collection": "Monaco Block",
+    "description": "Powerful sunbeds with characteristic block legs. For premium villas and luxury resorts.",
+    "image": "/images/product-3.jpg",
+    "images": [
+      "/images/product-3.jpg",
+      "/images/craft.jpg"
+    ]
+  },
+  {
+    "id": "azur-lounge-set",
+    "name": "Azur Lounge Set",
+    "collection": "Azur Lounge",
+    "collectionDescription": "Azur Lounge embodies serene simplicity with clean lines and natural materials. This minimalist collection creates a calming atmosphere.",
+    "description": "Minimalist lounge set with clean lines and natural materials. Serene outdoor architecture for modern homes.",
+    "image": "/images/azur-lounge.png",
+    "images": [
+      "/images/azur-lounge.png",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "azur-dining-table",
+    "name": "Azur Dining Table",
+    "collection": "Azur Lounge",
+    "description": "Minimalist dining table with clean lines and natural materials. Modern elegance for contemporary homes.",
+    "image": "/images/product-1.jpg",
+    "images": [
+      "/images/product-1.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "azur-sunbeds",
+    "name": "Azur Sunbeds",
+    "collection": "Azur Lounge",
+    "description": "Minimalist sunbeds with serene forms. For modern villas and architectural gardens.",
+    "image": "/images/product-3.jpg",
+    "images": [
+      "/images/product-3.jpg",
+      "/images/craft.jpg"
+    ]
+  },
+  {
+    "id": "opus-round-lounge",
+    "name": "Opus Round Lounge",
+    "collection": "Opus Round",
+    "collectionDescription": "Opus Round is a sculptural artwork in teak with flowing organic curves. This collection creates a warm, inviting atmosphere.",
+    "description": "Artwork in teak with organic curves. Soft, inviting atmosphere for high-end design lovers.",
+    "image": "/images/opus-round.png",
+    "images": [
+      "/images/opus-round.png",
+      "/images/craft.jpg"
+    ]
+  },
+  {
+    "id": "opus-dining-table",
+    "name": "Opus Round Dining Table",
+    "collection": "Opus Round",
+    "description": "Artistic dining table with organic curves. Artwork for high-end dinners and design lovers.",
+    "image": "/images/product-1.jpg",
+    "images": [
+      "/images/product-1.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "opus-sunbeds",
+    "name": "Opus Round Sunbeds",
+    "collection": "Opus Round",
+    "description": "Artistic sunbeds with organic forms. For high-end resorts and design-oriented villas.",
+    "image": "/images/product-2.jpg",
+    "images": [
+      "/images/product-2.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "ventura-dining",
+    "name": "Ventura Slat Dining Set",
+    "collection": "Ventura Slat",
+    "collectionDescription": "Ventura Slat creates rhythm and elegance with vertical teak slats. This modern collection brings structure and refinement to outdoor spaces.",
+    "description": "Modern collection with vertical teak slats. Rhythm and elegance for architect homes and clean gardens.",
+    "image": "/images/ventura-slat.png",
+    "images": [
+      "/images/ventura-slat.png",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "ventura-lounge",
+    "name": "Ventura Slat Lounge",
+    "collection": "Ventura Slat",
+    "description": "Modern lounge set with vertical teak slats. Rhythm and elegance for architect homes and clean gardens.",
+    "image": "/images/product-1.jpg",
+    "images": [
+      "/images/product-1.jpg",
+      "/images/hero.jpg"
+    ]
+  },
+  {
+    "id": "ventura-sunbeds",
+    "name": "Ventura Slat Sunbeds",
+    "collection": "Ventura Slat",
+    "description": "Modern sunbeds with vertical teak slats. Rhythm and elegance for architect homes.",
+    "image": "/images/product-3.jpg",
+    "images": [
+      "/images/product-3.jpg",
+      "/images/craft.jpg"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "Calara Outdoor - Luxe Teak Meubels",
+  "short_name": "Calara Outdoor",
+  "description": "Exclusieve teak meubels met Europese elegantie. 7 unieke collecties handgemaakt teak furniture voor villa's, resorts en moderne woningen.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#D4AF37",
+  "orientation": "portrait-primary",
+  "categories": ["shopping", "lifestyle", "business"],
+  "lang": "nl",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/hero.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide"
+    }
+  ]
+}
